@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Space Discovery Simulator</title>
+
+    <!-- Import clean modern Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="space-bg-overlay"></div>
+
+    <div class="container">
+
+        <!-- Minimalist Sci-Fi Header -->
+        <header>
+            <h1>DEEP SPACE STATION</h1>
+            <p class="subtitle">HTML5 Canvas Graphics Pipeline Demo</p>
+        </header>
+
+        <!-- Simplified Dashboard -->
+        <div class="dashboard">
+
+            <div class="card">
+                <div class="card-header">⚡ Station Power</div>
+                <div class="metric-container">
+                    <span class="metric-value" id="powerText">100%</span>
+                    <span class="metric-unit">GW</span>
+                </div>
+                <div class="power-bar-bg">
+                    <div class="power-bar-fill" id="powerFill" style="width: 100%;"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">🛸 Active Fleet</div>
+                <div class="fleet-stats">
+                    <div class="stat-row">
+                        <span>Cruisers in Space:</span>
+                        <strong id="activeShips">0</strong>
+                    </div>
+                    <div class="stat-row">
+                        <span>Docked in Hangar:</span>
+                        <strong id="dockedShips">0</strong>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Clean Canvas Viewport -->
+        <div class="canvas-wrapper">
+            <canvas id="canvas" width="1000" height="520"></canvas>
+        </div>
+
+        <!-- Clean Control Console -->
+        <div class="controls-panel">
+            <div class="controls">
+                <button id="launchBtn" class="btn-cyan">🚀 Launch Cruiser</button>
+                <button id="asteroidBtn" class="btn-amber">☄️ Deploy Asteroid</button>
+                <button id="warpBtn" class="btn-primary">🌌 Engage Warp Speed</button>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
